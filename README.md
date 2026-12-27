@@ -25,7 +25,7 @@
 
 <p align="center">
   I am a passionate <b>Java Backend Developer</b> and <b>Spring Boot Developer</b> pursuing my B.Tech in <b>Computer Science (Artificial Intelligence)</b> at <b>Parul University</b>, India. 
-  My work centers around designing robust, scalable backend architectures, building production-grade enterprise services, and exploring automated, high-frequency quantitative financial trading applications. I am actively refining my understanding of high-throughput system designs, WebSocket integrations, caching mechanisms, and microservice topologies.
+  My work centers around designing robust, scalable backend architectures, building production-grade enterprise services, and exploring automated, high-frequency quantitative financial trading applications. I am actively refining my understanding of high-throughput system designs, WebSocket integrations, caching mechanisms, microservice topologies and Capital markets.
 </p>
 
 <p align="center">
